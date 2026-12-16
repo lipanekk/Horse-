@@ -12,7 +12,7 @@ upraveno: 2026-12-16
 - Skica od Filipa: `Assets/Reference/Mapa/mapa-skica.jpg`
 - Plán s rozměry: `Assets/Reference/Mapa/mapa-plan.png`
 - Koncept z Higgsfieldu: `Assets/Reference/Mapa/mapa-koncept-1.png` ⭐ a `mapa-koncept-2.png`
-- Prompt pro Studio: `Mapa/PROMPT-ROBLOX-STUDIO.md`
+- Prompt pro Studio: `Mapa/PROMPT-ROBLOX-MODELY.md` ⭐ (s modely z Blenderu), záloha z Partů: `Mapa/PROMPT-ROBLOX-STUDIO.md`
 
 ## Co na mapě je
 1. **Stáj**: 10 boxů (5 nahoře, 5 dole), uprostřed červený koberec.

@@ -5,6 +5,8 @@ pro: Claude Code s Roblox Studio MCP (jde i do Studio Assistanta)
 upraveno: 2026-12-16
 ---
 
+> ⚠️ Nahrazeno: použij `Mapa/PROMPT-ROBLOX-MODELY.md` (s modely z Blenderu). Tenhle greybox je jen záloha.
+
 # Prompt: postav greybox mapy v Roblox Studiu
 
 **Jak použít:** otevři prázdné místo (Baseplate) v Roblox Studiu, připoj MCP a vlož celý blok níž.
