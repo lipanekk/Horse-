@@ -84,6 +84,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Budovy/portal | ☑ hotovo | 1474 tris, 9,2×7,2×7,4 m; vír jako portal_Glow |
 | Kone/04-hnedy | ☑ hotovo | 1224 tris; listy a větvičky v hřívě a ocasu |
 | Kone/05-mechovy | ☑ hotovo | 1534 tris; mech, kapky, houbičky |
+| Kone/06-jeleni | ☑ hotovo | 1668 tris; paroží, bílé skvrny |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
