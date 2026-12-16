@@ -111,6 +111,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Louky/5-bazina | ☑ hotovo | mangrovník 228, leknín 148, orobinec 188, kámen 60 tris |
 | Louky/6-hory | ☑ hotovo | smrk se sněhem 134, krystal 132, kámen se sněhem 88 tris |
 | Louky/7-sopka | ☑ hotovo | lávový kámen 196, ohnivý krystal 132, čedičové sloupy 200, lávová louže 84 tris; láva a krystal jako _Glow |
+| Louky/8-duhove-udoli | ☑ hotovo | růžový strom 156, fialový strom 156, krystal 132, kámen 132 tris |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
