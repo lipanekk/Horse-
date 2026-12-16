@@ -95,6 +95,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/14-zabi | ☑ hotovo | 1540 tris; žabí oči nahoře, široká pusa |
 | Kone/15-lekninovy | ☑ hotovo | 1400 tris; lekníny a lotosy, zavřené oči |
 | Kone/16-snehovy | ☑ hotovo | 1256 tris; šála, růžové tváře |
+| Kone/17-ledovy | ☑ hotovo | 1152 tris; krystalová hříva a krystaly na zádech |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
