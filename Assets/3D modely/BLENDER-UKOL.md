@@ -79,7 +79,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/01-bily | ☑ hotovo | 1128 tris, 0,78×3,03×2,72 m; základ pro ostatní koně |
 | Kone/02-cerny | ☑ hotovo | 1168 tris; ježatá hříva, hvězda na čele |
 | Kone/03-sedy | ☑ hotovo | 1808 tris; světlé šestiúhelníkové skvrny |
-| Budovy/staj | ☑ hotovo | 2022 tris, 18,2×8×6,7 m; světlo lucerny jako staj_Glow |
+| Budovy/staj | ☑ hotovo | předěláno podle skici mapy: 10 boxů, ulička s kobercem, šlechtírna za příčkou; 2896 tris, 82×42 studů; střecha zvlášť (staj_Strecha), lucerny staj_Glow |
 | Budovy/slechtirna | ☑ hotovo | 2736 tris, 15,2×13,2×8 m; srdcové okno, stopky; lucerny jako slechtirna_Glow |
 | Budovy/portal | ☑ hotovo | 1474 tris, 9,2×7,2×7,4 m; vír jako portal_Glow |
 | Kone/04-hnedy | ☑ hotovo | 1224 tris; listy a větvičky v hřívě a ocasu |

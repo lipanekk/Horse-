@@ -1,31 +1,38 @@
 # Stáj – prompt (skill blender-asset-prompt-generator)
 
 ## 1. Vizuální záměr
-Hranatá low-poly stáj s červenou sedlovou střechou, hrázděním a 4 otevřenými stáními se senem.
-Reference: `Assets/Reference/Budovy/staj.png`. Flat shading, jen vertex colors.
+Hranatá low-poly stáj podle skici mapy (`Assets/Reference/Mapa/mapa-skica.jpg`, plán `mapa-plan.png`):
+10 boxů (5 a 5) podél uličky s červeným kobercem, na konci za příčkou šlechtírna. Vzhled podle
+`Assets/Reference/Budovy/staj.png`: červená sedlová střecha, hrázdění, vikýře. Flat shading, jen vertex colors.
 
 ## 2. Geometrie a mesh
-Osa Z nahoru, vstupy do stání koukají do -Y, origin uprostřed na zemi. Metry (1 stud = 0,28 m).
-1. Travnatý podstavec 17,6 × 8 × 0,3 m.
-2. Uzavřená část vlevo 3,5 × 4,2 × 3,4 m se štítem, oknem (4 tabulky) a lucernou.
-3. 4 stání po 3 m: zadní stěna, přepážky, sloupy 0,32 m na kamenných patkách, vzpěry 45°, trám nahoře.
-4. Dvířka 2,55 × 1,25 m s křížem (X) a panty, uvnitř kupka sena (osmiboký kužel).
-5. Sedlová střecha 44°, hřeben Z 6 m, přesah 0,4 m, hřebenáč tmavší.
-6. 3 vikýře s křížovým oknem a malou stříškou.
-7. 2 žlaby s vodou, cedule se šipkou, keře, kameny, trsy trávy.
+Osa Z nahoru, vchod v -X, šlechtírna v +X. Origin (0,0,0) = střed vchodu na úrovni podlahy (stejně jako MAPA-PLAN).
+Metry, 1 stud = 0,28 m. Rozměry ve studech:
+1. Podlaha 82 × 42, stěny výška 14, tloušťka 1. Vchod 12 široký bez dveří.
+2. Ulička 12 široká (Y −6 až 6). Koberec 8 × 61 se zlatým lemem, končí u příčky.
+3. Boxy 01–05 (Y+) a 06–10 (Y−): 12 × 14 každý, přepážky výška 8, vepředu zídka výška 5
+   s dvířky (X kříž), uvnitř sláma a kupka sena. Nad dvířky prázdná cedulka (číslo a jméno dá skript).
+4. Příčka u X 61,5 s dveřmi 8 širokými přesně na konci koberce.
+5. Šlechtírna X 62–81: dva zlaté podstavce A (Y+11) a B (Y−11), srdcové hnízdo se senem u zadní stěny,
+   srdcové okno v zadní stěně.
+6. Sedlová střecha, hřeben 26, přesah, 3 vikýře na straně Y−. Střecha je samostatný mesh `staj_Strecha`.
 Rozpočet: max 3000 trojúhelníků.
 
 ## 3. Spatial description
-Celkem ~17,6 × 8 m, výška 6,2 m. Asymetrie: uzavřená část jen vlevo (-X), cedule vpravo (+X).
+Celkem 82 × 42 × 27 studů (~23 × 11,8 × 7,6 m). Symetrická podle osy X, kromě vikýřů (jen Y−).
 
 ## 4. Materiály a barvy (vertex colors, Col, Face Corner, Byte Color)
-- desky `#E3B26C`, trámy `#C0702F`, tmavé detaily `#8C4A22`, vnitřek stání `#7E4521`
-- střecha `#E8443A`, hřebenáč `#C9342C`, tráva `#5DBB3F`, kámen `#8F9095`
-- seno `#F2B829`, voda `#3FA9F5`, sklo `#49B3F2`, kov `#2A2A2A`
-- světlo lucerny `#FFD23F` = samostatný mesh `staj_Glow` (v Robloxu Neon)
+- podlaha `#C8894A`, šlechtírna `#D9A066`, boxy `#8B5A2B`, dvířka `#A8683A`
+- koberec `#E53935`, lem a podstavce `#F2C230`, seno `#F2B829`
+- desky `#E3B26C`, trámy `#B8692E`, kámen `#8F9095`, sklo `#49B3F2`, cedulky `#EAD3A6`
+- střecha `#E04B3C`, hřebenáč `#C23A2E`
+- světlo luceren `#FFD23F` = samostatný mesh `staj_Glow` (v Robloxu Neon)
 
 ## 5. Blender krok za krokem
-Kvádry a lofty → join (svítící zvlášť) → Recalculate Outside (blender-face-orientation) → bake do `Col` (blender-roblox-vertex-bake) → kontrola počtu trojúhelníků.
+Kvádry a hranoly → join na 3 objekty (staj, staj_Strecha, staj_Glow) → Recalculate Outside
+(blender-face-orientation) → bake do `Col` (blender-roblox-vertex-bake) → kontrola počtu trojúhelníků.
 
 ## 6. Export
-FBX, global scale 1.0, Forward -Z, Up Y, Apply Unit, Triangulate, Smoothing Face, colors sRGB → `Assets/3D modely/Budovy/staj.fbx`.
+`Budovy/staj.fbx`, Forward −Z, Up Y, scale 1.0 (model v metrech), Triangulate, Smoothing Face, colors sRGB.
+V Robloxu: `UsePartColor = false`. Střechu jde schovat (Transparency 1), když je hráč uvnitř.
+Body pro skripty (MistoKone, Rodic_A/B, Hribe) dej jako neviditelné Party podle MAPA-PLAN.
