@@ -92,6 +92,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/11-kaktusovy | ☑ hotovo | 1292 tris; bodliny, kytka |
 | Kone/12-velbloudi | ☑ hotovo | 1174 tris; hrb |
 | Kone/13-bahenni | ☑ hotovo | 1478 tris; bahenní fleky a kapky |
+| Kone/14-zabi | ☑ hotovo | 1540 tris; žabí oči nahoře, široká pusa |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
