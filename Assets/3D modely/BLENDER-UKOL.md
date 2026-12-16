@@ -98,6 +98,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/17-ledovy | ☑ hotovo | 1152 tris; krystalová hříva a krystaly na zádech |
 | Kone/18-jakovy | ☑ hotovo | 1368 tris; dlouhá srst, rohy |
 | Kone/19-lavovy | ☑ hotovo | 1632 tris; praskliny a plameny jako 19-lavovy_Glow |
+| Kone/20-popelavy | ☑ hotovo | 1524 tris; šmouhy, jiskry jako 20-popelavy_Glow |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
