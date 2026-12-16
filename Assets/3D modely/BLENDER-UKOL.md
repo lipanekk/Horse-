@@ -109,6 +109,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Louky/3-plaz | ☑ hotovo | palma 214, mušle 80, hvězdice 100, kámen 44 tris |
 | Louky/4-poust | ☑ hotovo | kaktus 304, skála 100, kulatý kaktus 172, kámen 44 tris |
 | Louky/5-bazina | ☑ hotovo | mangrovník 228, leknín 148, orobinec 188, kámen 60 tris |
+| Louky/6-hory | ☑ hotovo | smrk se sněhem 134, krystal 132, kámen se sněhem 88 tris |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
