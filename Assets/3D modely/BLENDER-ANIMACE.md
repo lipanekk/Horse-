@@ -116,18 +116,18 @@ Když něco nevyjde, zkus jednou znovu. Když ani pak, zapiš to do **Problémy*
 ## Stav
 | Co | Stav | Poznámka |
 |---|---|---|
-| Kostra + skinning 01-bily | ☐ | |
-| Idle | ☐ | |
-| Walk | ☐ | |
-| Gallop | ☐ | |
-| Eat | ☐ | |
-| Happy | ☐ | |
-| Scared | ☐ | |
-| Lie | ☐ | |
-| Skinning koní 02–25 | ☐ | |
-| Křidélka 22 | ☐ | |
-| Export FBX | ☐ | |
-| Náhledová videa | ☐ | |
+| Kostra + skinning 01-bily | ☑ | `KunRig`, 25 kostí, max 3 kosti na vertex, váhy normalizované. Váhy počítá skript `Animace/kun_rig.py` (místo Automatic weights, ať jsou stejné u všech 25 koní): trup/krk/nohy/ocas plynule, hlava a kopyta tuhé, spodek čumáku a pusa `Jaw`, hříva `Neck1/Neck2`, ofina `Head` |
+| Idle | ☑ | 0–120, smyčka: dýchání, mávnutí ocasem, cuknutí uchem, kývnutí hlavou |
+| Walk | ☑ | 0–30, smyčka: LZ → LP → PZ → PP, hlava kývá 2× za krok |
+| Gallop | ☑ | 0–18, smyčka: fáze ve vzduchu (sn. 13–18), vlnění trupu, ocas dozadu |
+| Eat | ☑ | 0–90, smyčka: hlava u země, žvýkání `Jaw`, v půlce zvedne hlavu |
+| Happy | ☑ | 0–45: poskok se skrčením, vzepnutí na zadní (řehtá), kývnutí, konec = začátek `Idle` |
+| Scared | ☑ | 0–30: hlava nahoru, uši dozadu, couvne o 2 kroky, konec = začátek `Idle` |
+| Lie | ☑ | 0–90, smyčka: nohy pod sebou, pomalé dýchání, mávne ocasem |
+| Skinning koní 02–25 | ☑ | Všichni mají stejné tělo jako 01, kosti na stejných místech. Doplňky na jedné kosti (paroží, rohy, roh → `Head`; šála, šátek, mušle → `Neck1`; hrb, krystaly, houbičky → `Hips/Spine`). `_Glow` (19, 20, 23, 25) zvlášť, napojené na kostru. Kontrola 12, 14, 18 ve všech akcích: nic se neboří |
+| Křidélka 22 | ☑ | `Wing.L/R` (rodič `Chest`) jen u 22. Idle, Walk, Eat, Lie lehce; Gallop, Happy, Scared rychle |
+| Export FBX | ☑ | `export-rig/`: 25× `kun-XX-nazev-rig.fbx`, 7× `anim-<Akce>.fbx`, 7× `anim-22-<Akce>.fbx`. Osy a měřítko jako `export/`. Jen loc+rot (Roblox neumí scale kostí), IK zapečené a smazané. Ověřeno zpětným importem v Blenderu, v Roblox Studiu zatím ne |
+| Náhledová videa | ☑ | `Animace/nahledy/`: 7 akcí (boční pohled) + `vsichni-kone-walk.mp4` |
 
 ## Problémy
-(sem zapiš, co nevyšlo)
+Nic neselhalo.
