@@ -105,6 +105,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/24-jednorozec | ☑ hotovo | 1174 tris; zlatý roh, růžovo-fialová hříva |
 | Kone/25-duhovy | ☑ hotovo | 1488 tris; duhová srst, zlatá kopyta, jiskry jako 25-duhovy_Glow |
 | Louky/1-zelena-louka | ☑ hotovo | strom 156, kámen 44, keř 72, květiny 296, plot 78 tris |
+| Louky/2-les | ☑ hotovo | smrk 98, houba 210, kmen 98, pařez 100 tris |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
