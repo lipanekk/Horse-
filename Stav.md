@@ -30,3 +30,4 @@ upraveno: 2026-12-16
 | Datum | Co se udělalo |
 |---|---|
 | 2026-12-16 | A1 hotové: brief 10/10, reference stylu a koní (hranatý low-poly) z Higgsfieldu |
+| 2026-12-16 | Plán mapy: skica, plán s rozměry, `Mapa/MAPA-PLAN.md` (návrh, 3 otevřené otázky) |
