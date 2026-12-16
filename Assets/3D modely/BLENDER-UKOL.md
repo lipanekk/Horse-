@@ -1,0 +1,82 @@
+# Blender úkol – Horse (modelování přes Blender MCP)
+
+Tohle je zadání pro Claude Code na Filipově PC s Blender MCP.
+Pracuj sám, Filip je ve škole. Neptej se, rozhodni podle tohoto souboru.
+
+## Styl (platí pro všechno)
+- **Hranatý low-poly + trochu meme.** Velké ploché plochy, ostré hrany, flat shading.
+- Hlavní vzor: `Assets/Reference/Kone/bily-kun-hranaty.png` (6 pohledů).
+- Barvy jen přes **vertex colors** (žádné textury).
+- Koně: 800–2000 trojúhelníků. Budovy: max 3000.
+- Velikost koně: výška v kohoutku cca 1,6 m (v Robloxu ~5,5 studů).
+- Oči: velké, výrazné (bílá + černá zornice + víčko). Výraz podle reference.
+
+## Postup pro každý model
+1. Otevři referenci (cesta v tabulce).
+2. Vymodeluj podle ní (skill `blender-asset-prompt-generator` pro rozpis tvaru).
+3. Oprav normály (skill `blender-face-orientation`).
+4. Zapeč barvy do vertex colors a exportuj FBX (skill `blender-roblox-vertex-bake`).
+5. Ulož `.blend` i `.fbx` do `Assets/3D modely/<skupina>/` a udělej render náhledu (`<nazev>-nahled.png`).
+
+Když model nevyjde, zkus jednou znovu. Když ani pak, zapiš ho do sekce **Problémy** dole a jdi na další.
+
+## Pořadí (priorita shora)
+
+### 1. Základ (nejdřív, potřeba pro C1)
+| # | Model | Reference | Soubor |
+|---|---|---|---|
+| 1 | Bílý kůň (základní kostra pro ostatní) | `Reference/Kone/bily-kun-hranaty.png` + `Kone/01-bily.png` | `Kone/01-bily` |
+| 2 | Černý kůň | `Reference/Kone/cerny-kun-hranaty.png` + `Kone/02-cerny.png` | `Kone/02-cerny` |
+| 3 | Šedý kůň | `Reference/Kone/03-sedy.png` | `Kone/03-sedy` |
+| 4 | Stáj | `Reference/Budovy/staj.png` | `Budovy/staj` |
+| 5 | Šlechtírna | `Reference/Budovy/slechtirna.png` | `Budovy/slechtirna` |
+| 6 | Portál | `Reference/Budovy/portal.png` | `Budovy/portal` |
+
+**Tip:** Bílého koně udělej pečlivě. Ostatní koně z něj vycházej (kopie + úprava tvaru), ať mají stejné proporce. Každý kůň ale musí mít **vlastní tvar** podle reference (paroží, hrb, ploutve…).
+
+### 2. Ostatní koně (pořadí podle luk)
+| # | Kůň | Reference |
+|---|---|---|
+| 7 | Hnědý (listí v hřívě) | `Kone/04-hnedy.png` |
+| 8 | Mechový (mech, houbičky) | `Kone/05-mechovy.png` |
+| 9 | Jelení (paroží, skvrny) | `Kone/06-jeleni.png` |
+| 10 | Plavý (mušle) | `Kone/07-plavy.png` |
+| 11 | Mořský (ploutve) | `Kone/08-morsky.png` |
+| 12 | Perleťový (perly) | `Kone/09-perletovy.png` |
+| 13 | Pískový (šátek) | `Kone/10-piskovy.png` |
+| 14 | Kaktusový (bodliny, kytka) | `Kone/11-kaktusovy.png` |
+| 15 | Velbloudí (hrb) | `Kone/12-velbloudi.png` |
+| 16 | Bahenní | `Kone/13-bahenni.png` |
+| 17 | Žabí (žabí oči a pusa) | `Kone/14-zabi.png` |
+| 18 | Leknínový | `Kone/15-lekninovy.png` |
+| 19 | Sněhový (šála) | `Kone/16-snehovy.png` |
+| 20 | Ledový (krystaly) | `Kone/17-ledovy.png` |
+| 21 | Jakový (dlouhá srst, rohy) | `Kone/18-jakovy.png` |
+| 22 | Lávový (praskliny, plameny) | `Kone/19-lavovy.png` |
+| 23 | Popelavý | `Kone/20-popelavy.png` |
+| 24 | Parní (pára) | `Kone/21-parni.png` |
+| 25 | Mrakový (křidélka) | `Kone/22-mrakovy.png` |
+| 26 | Hvězdný (hvězdy) | `Kone/23-hvezdny.png` |
+| 27 | Jednorožec (roh) | `Kone/24-jednorozec.png` |
+| 28 | Duhový (legenda) | `Kone/25-duhovy.png` |
+
+Cesty jsou od `Assets/Reference/`. Výstup do `Assets/3D modely/Kone/<stejné jméno>`.
+
+### 3. Louky (jen kusy prostředí, ne celá mapa)
+Z každé louky 3–5 typických objektů (strom, kámen, keř…). Reference v `Reference/Louky/`.
+Výstup do `Assets/3D modely/Louky/<louka>/`.
+
+## Svítící věci
+Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přidá až v Robloxu (Neon materiál / PointLight). Nech je jako **samostatný mesh**, ať jde v Robloxu dát Neon.
+
+## Na konci
+- Commit a push všeho (`.blend`, `.fbx`, náhledy).
+- Do tabulky níže zapiš stav každého modelu.
+
+## Stav
+| Model | Stav | Poznámka |
+|---|---|---|
+| | | |
+
+## Problémy
+(sem zapiš, co nevyšlo)
