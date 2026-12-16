@@ -80,6 +80,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/02-cerny | ☑ hotovo | 1168 tris; ježatá hříva, hvězda na čele |
 | Kone/03-sedy | ☑ hotovo | 1808 tris; světlé šestiúhelníkové skvrny |
 | Budovy/staj | ☑ hotovo | 2022 tris, 18,2×8×6,7 m; světlo lucerny jako staj_Glow |
+| Budovy/slechtirna | ☑ hotovo | 2736 tris, 15,2×13,2×8 m; srdcové okno, stopky; lucerny jako slechtirna_Glow |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
