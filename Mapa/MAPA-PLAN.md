@@ -121,3 +121,4 @@ Workspace
 1. **Jeden hráč, nebo víc?** Brief říká „každý hráč vlastní plochu“. Je tahle mapa jedna plocha (a vedle bude víc kopií), nebo jedna sdílená mapa pro všechny?
 2. **TRH**: je to portál do jiného místa, nebo stánek přímo na placu?
 3. Sedí 8 + 1 portálů, nebo chceš míň (MVP se 3 loukami)?
+4. **Model stáje z Blenderu nesedí na skicu.** `Assets/3D modely/Budovy/staj.blend` má 4 boxy otevřené ven a žádnou uličku. Skica chce 10 boxů uvnitř, koberec a šlechtírnu na konci. Předělat model, nebo stáj postavit z Partů přímo ve Studiu?
