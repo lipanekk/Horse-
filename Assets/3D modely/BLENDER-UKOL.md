@@ -101,6 +101,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/20-popelavy | ☑ hotovo | 1524 tris; šmouhy, jiskry jako 20-popelavy_Glow |
 | Kone/21-parni | ☑ hotovo | 1242 tris; hříva a ocas z páry, obláčky |
 | Kone/22-mrakovy | ☑ hotovo | 1458 tris; obláčky, křidélka |
+| Kone/23-hvezdny | ☑ hotovo | 1912 tris; hvězdy a souhvězdí jako 23-hvezdny_Glow |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
