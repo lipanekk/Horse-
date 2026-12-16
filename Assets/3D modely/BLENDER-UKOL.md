@@ -85,6 +85,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/04-hnedy | ☑ hotovo | 1224 tris; listy a větvičky v hřívě a ocasu |
 | Kone/05-mechovy | ☑ hotovo | 1534 tris; mech, kapky, houbičky |
 | Kone/06-jeleni | ☑ hotovo | 1668 tris; paroží, bílé skvrny |
+| Kone/07-plavy | ☑ hotovo | 1252 tris; mušle a mořská hvězdice |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
