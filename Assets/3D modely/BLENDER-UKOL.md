@@ -78,6 +78,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 |---|---|---|
 | Kone/01-bily | ☑ hotovo | 1128 tris, 0,78×3,03×2,72 m; základ pro ostatní koně |
 | Kone/02-cerny | ☑ hotovo | 1168 tris; ježatá hříva, hvězda na čele |
+| Kone/03-sedy | ☑ hotovo | 1808 tris; světlé šestiúhelníkové skvrny |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
