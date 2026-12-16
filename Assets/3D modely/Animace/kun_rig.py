@@ -27,8 +27,8 @@ for side, sx in (('L', 1), ('R', -1)):
     BONES[f'FrontLeg_Upper.{side}'] = ('Chest', (x, -0.5, 1.12), (x, -0.53, 0.6))
     BONES[f'FrontLeg_Lower.{side}'] = (f'FrontLeg_Upper.{side}', (x, -0.53, 0.6), (x, -0.5, 0.2))
     BONES[f'FrontHoof.{side}'] = (f'FrontLeg_Lower.{side}', (x, -0.5, 0.2), (x, -0.5, 0.0))
-    BONES[f'BackLeg_Upper.{side}'] = ('Hips', (x, 0.5, 1.12), (x, 0.53, 0.6))
-    BONES[f'BackLeg_Lower.{side}'] = (f'BackLeg_Upper.{side}', (x, 0.53, 0.6), (x, 0.5, 0.2))
+    BONES[f'BackLeg_Upper.{side}'] = ('Hips', (x, 0.5, 1.12), (x, 0.47, 0.6))
+    BONES[f'BackLeg_Lower.{side}'] = (f'BackLeg_Upper.{side}', (x, 0.47, 0.6), (x, 0.5, 0.2))
     BONES[f'BackHoof.{side}'] = (f'BackLeg_Lower.{side}', (x, 0.5, 0.2), (x, 0.5, 0.0))
 
 LEGS = {  # klíč: (přední/zadní, strana, x, y)
@@ -558,7 +558,7 @@ def a_lie(f, N=90):
     P['Tail3'] = {'rot': (-15, 0, sw(f, 59, 79, 24))}
     # nohy pod sebou (absolutní cíle kopyt = posun od klidu)
     P['IK'] = {'FL.L': (-0.1, -0.05, 92), 'FL.R': (-0.1, -0.05, 92),
-               'BL.L': (0.1, -0.05, -92), 'BL.R': (0.1, -0.05, -92)}
+               'BL.L': (-0.07, -0.05, 92), 'BL.R': (-0.07, -0.05, 92)}
     return P
 
 ACTIONS = [  # jméno, délka, funkce, smyčka
