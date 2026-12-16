@@ -89,6 +89,7 @@ Láva, hvězdy, portál, duhová aura: v Blenderu jen barva. Svícení se přid�
 | Kone/08-morsky | ☑ hotovo | 1170 tris; pruhy, ploutve, rybí ocas |
 | Kone/09-perletovy | ☑ hotovo | 1448 tris; pastelové plochy, perly |
 | Kone/10-piskovy | ☑ hotovo | 1182 tris; červený šátek |
+| Kone/11-kaktusovy | ☑ hotovo | 1292 tris; bodliny, kytka |
 
 ## Problémy
 (sem zapiš, co nevyšlo)
